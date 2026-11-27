@@ -1,8 +1,6 @@
-programa
-{
-	funcao inicio()
-	{
-		// Variáveis de controle de navegação
+programa {
+
+  // Variáveis de controle de navegação
 		inteiro opcao_menu_principal = -1
 		inteiro opcao_crud = -1
 		inteiro opcao_pagamento = 0
@@ -25,6 +23,8 @@ programa
 		real valor_desconto = 0.0
 		real valor_final = 0.0
 
+	funcao inicio() {
+		
 		// 1. LAÇO PRINCIPAL DO SISTEMA
 		enquanto (opcao_menu_principal != 0)
 		{
